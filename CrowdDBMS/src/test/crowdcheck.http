@@ -1,0 +1,164 @@
+
+### 1. Get all locations
+GET http://localhost:8080/api/locations
+
+
+### 2. Add Main Entrance
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "locationName": "Main Entrance",
+  "locationType": "ENTRANCE",
+  "capacity": 100,
+  "currentCrowdCount": 20
+}
+
+
+### 3. Add Food Court
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "locationName": "Food Court",
+  "locationType": "FOOD_COURT",
+  "capacity": 200,
+  "currentCrowdCount": 150
+}
+
+
+### 4. Add Auditorium
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "locationName": "Auditorium",
+  "locationType": "AUDITORIUM",
+  "capacity": 500,
+  "currentCrowdCount": 450
+}
+
+
+### 5. Add Parking Area
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "locationName": "Parking Area",
+  "locationType": "PARKING",
+  "capacity": 150,
+  "currentCrowdCount": 50
+}
+
+
+### 6. Update crowd count
+PUT http://localhost:8080/api/locations/1/crowd?count=75
+
+
+### 7. Get all alerts
+GET http://localhost:8080/api/alerts
+
+
+### 8. View crowd history for location 1
+GET http://localhost:8080/api/history/1
+
+
+### 9. Add user
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "userName": "Admin User",
+  "email": "admin@example.com",
+  "contactInfo": "9876543210",
+  "userRole": "ADMIN"
+}
+
+
+### 10. Get all users
+GET http://localhost:8080/api/users
+
+
+### 11. Get user by ID
+GET http://localhost:8080/api/users/1
+
+
+### 12. Delete user by ID
+DELETE http://localhost:8080/api/users/1
+
+
+### 13. Get alert by ID
+GET http://localhost:8080/api/alerts/1
+
+
+### 14. Acknowledge alert
+PUT http://localhost:8080/api/alerts/1/status?status=ACKNOWLEDGED
+
+
+### 15. Resolve alert
+PUT http://localhost:8080/api/alerts/1/status?status=RESOLVED
+
+### Update crowd count
+PUT http://localhost:8080/api/locations/1/crowd?count=75
+
+### 1. Get all locations
+GET http://localhost:8080/api/locations
+
+### 2. Get all users
+GET http://localhost:8080/api/users
+
+### 3. Get all alerts
+GET http://localhost:8080/api/alerts
+
+### 4. Update crowd count
+PUT http://localhost:8080/api/locations/1/crowd?count=75
+
+### 5. View crowd history
+GET http://localhost:8080/api/history/1
+
+### 6. Get user by ID
+GET http://localhost:8080/api/users/1
+
+### 7. Get alert by ID
+GET http://localhost:8080/api/alerts/1
+
+### 8. Acknowledge alert
+PUT http://localhost:8080/api/alerts/1/status?status=ACKNOWLEDGED
+
+### 9. Resolve alert
+PUT http://localhost:8080/api/alerts/1/status?status=RESOLVED
+
+### 1. Get all locations
+GET http://localhost:8080/api/locations
+
+### 2. Get all users
+GET http://localhost:8080/api/users
+
+### 3. Get all crowd alerts
+GET http://localhost:8080/api/alerts
+
+### 4. Get crowd history for location 1
+GET http://localhost:8080/api/history/1
+
+### 5. Add a new location
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "locationName": "Library",
+  "locationType": "ENTRANCE",
+  "capacity": 80,
+  "currentCrowdCount": 10
+}
+
+### 6. Add a new user
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "userName": "Visitor One",
+  "email": "visitor1@example.com",
+  "contactInfo": "9876543214",
+  "userRole": "VISITOR"
+}
+
